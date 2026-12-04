@@ -55,3 +55,8 @@ h1{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.8
   .card__az .btn{flex:none;}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}
+
+/* pagina d'avviso (demo ritirata): contenuto centrato in mezzo allo schermo */
+.avviso{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;}
+.avviso .top{width:100%;}
+.avviso .wrap{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:96px;}
